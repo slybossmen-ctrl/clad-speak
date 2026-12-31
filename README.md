@@ -1,1 +1,1 @@
-Allows for Clad to speak his garble
+Allows for Clad to speak his garble.
